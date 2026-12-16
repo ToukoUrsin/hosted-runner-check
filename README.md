@@ -1,0 +1,2 @@
+# hosted-runner-check
+scratch
